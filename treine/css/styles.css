@@ -1,0 +1,47 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header{
+    display: flex;
+}
+.brand{
+    background-color: turquoise;
+    width: 50%;
+    padding: 10px;
+}
+.nav{
+    padding: 10px;
+    width: 50%;
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+.left-main{
+    width: 50%;
+}
+.left-main h1{
+    font-weight: lighter;
+}
+.left-main h1 span{
+    font-weight: bold;
+    color: turquoise;
+}
+.left-main p{
+    color: grey;
+}
+.left-main button{
+    border: none;
+    background-color: turquoise;
+    color: whitesmoke;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+.footer{
+    display: flex;
+}
